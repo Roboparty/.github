@@ -54,6 +54,11 @@ RPO是RoboParty 面向人形机器人的全栈开源框架，包含硬件驱动�
 将跑酷、舞蹈与交互动作在约 30 秒内重定向到任意人形机器人。
 
 
+### [ROMOMO](https://github.com/Roboparty/ROMOMO) <a href="https://github.com/Roboparty/ROMOMO/stargazers"><img src="https://img.shields.io/github/stars/Roboparty/ROMOMO?style=flat-square&amp;label=%E6%98%9F%E6%A0%87&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJsMy4wOSA2LjI2TDIyIDkuMjdsLTUgNC44NyAxLjE4IDYuODhMMTIgMTcuNzdsLTYuMTggMy4yNUw3IDE0LjE0IDIgOS4yN2w2LjkxLTEuMDF6Ii8%2BPC9zdmc%2B&amp;logoColor=white" alt="ROMOMO stars" height="24"></a> <a href="https://github.com/Roboparty/ROMOMO/forks"><img src="https://img.shields.io/github/forks/Roboparty/ROMOMO?style=flat-square&amp;label=%E5%88%86%E5%8F%89&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTUgNS4zNzJ2Ljg3OGMwIC40MTQuMzM2Ljc1Ljc1Ljc1aDQuNWEuNzUuNzUgMCAwIDAgLjc1LS43NXYtLjg3OGEyLjI1IDIuMjUgMCAxIDEgMS41IDB2Ljg3OGEyLjI1IDIuMjUgMCAwIDEtMi4yNSAyLjI1aC0xLjV2Mi4xMjhhMi4yNTEgMi4yNTEgMCAxIDEtMS41IDBWOC41aC0xLjVBMi4yNSAyLjI1IDAgMCAxIDMuNSA2LjI1di0uODc4YTIuMjUgMi4yNSAwIDEgMSAxLjUgMFpNNSAzLjI1YS43NS43NSAwIDEgMC0xLjUgMCAuNzUuNzUgMCAwIDAgMS41IDBabTYuNzUuNzVhLjc1Ljc1IDAgMSAwIDAtMS41Ljc1Ljc1IDAgMCAwIDAgMS41Wm0tMyA4Ljc1YS43NS43NSAwIDEgMC0xLjUgMCAuNzUuNzUgMCAwIDAgMS41IDBaIi8%2BPC9zdmc%2B&amp;logoColor=white" alt="ROMOMO forks" height="24"></a>
+
+ROMOMO 是开源、高性能的关节模组，身形紧凑、扭矩强劲。
+
+
 ---
 
 <table width="100%">

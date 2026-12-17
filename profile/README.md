@@ -54,6 +54,11 @@ A Humanoid System built by <a href="https://lab.roboparty.com/"><img src="assets
 Retarget parkour, dance and interaction clips onto any humanoid in about 30 seconds.
 
 
+### [ROMOMO](https://github.com/Roboparty/ROMOMO) <a href="https://github.com/Roboparty/ROMOMO/stargazers"><img src="https://img.shields.io/github/stars/Roboparty/ROMOMO?style=flat-square&amp;label=Stars&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJsMy4wOSA2LjI2TDIyIDkuMjdsLTUgNC44NyAxLjE4IDYuODhMMTIgMTcuNzdsLTYuMTggMy4yNUw3IDE0LjE0IDIgOS4yN2w2LjkxLTEuMDF6Ii8%2BPC9zdmc%2B&amp;logoColor=white" alt="ROMOMO stars" height="24"></a> <a href="https://github.com/Roboparty/ROMOMO/forks"><img src="https://img.shields.io/github/forks/Roboparty/ROMOMO?style=flat-square&amp;label=Forks&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTUgNS4zNzJ2Ljg3OGMwIC40MTQuMzM2Ljc1Ljc1Ljc1aDQuNWEuNzUuNzUgMCAwIDAgLjc1LS43NXYtLjg3OGEyLjI1IDIuMjUgMCAxIDEgMS41IDB2Ljg3OGEyLjI1IDIuMjUgMCAwIDEtMi4yNSAyLjI1aC0xLjV2Mi4xMjhhMi4yNTEgMi4yNTEgMCAxIDEtMS41IDBWOC41aC0xLjVBMi4yNSAyLjI1IDAgMCAxIDMuNSA2LjI1di0uODc4YTIuMjUgMi4yNSAwIDEgMSAxLjUgMFpNNSAzLjI1YS43NS43NSAwIDEgMC0xLjUgMCAuNzUuNzUgMCAwIDAgMS41IDBabTYuNzUuNzVhLjc1Ljc1IDAgMSAwIDAtMS41Ljc1Ljc1IDAgMCAwIDAgMS41Wm0tMyA4Ljc1YS43NS43NSAwIDEgMC0xLjUgMCAuNzUuNzUgMCAwIDAgMS41IDBaIi8%2BPC9zdmc%2B&amp;logoColor=white" alt="ROMOMO forks" height="24"></a>
+
+ROMOMO is a series of high-performance, open-source robotic joint modules with a compact form factor and powerful torque output.
+
+
 ---
 
 <table width="100%">
