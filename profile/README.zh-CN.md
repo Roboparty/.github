@@ -81,7 +81,7 @@ RoboParty 成立于 2025 年 2 月 21 日。RoboParty 打造全栈开源人形�
 <h3 align="center">加入社区，分享你的项目，与 RoboParty 一起探索。</h3>
 
 <p align="center">
-  <a href="assets/qrcode_qq2.jpg"><img src="https://img.shields.io/badge/QQ%E7%BE%A4-1078670917-12B7F5?style=flat-square&amp;logo=qq&amp;logoColor=white" alt="QQ群：1078670917" height="24"></a>
+  <a href="assets/qq-group-qrcode.jpg"><img src="https://img.shields.io/badge/QQ%E7%BE%A4-677469689-12B7F5?style=flat-square&amp;logo=qq&amp;logoColor=white" alt="QQ群：677469689" height="24"></a>
   <a href="assets/wechat.png"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E7%BE%A4-%E4%BA%8C%E7%BB%B4%E7%A0%81-07C160?style=flat-square&amp;logo=wechat&amp;logoColor=white" alt="微信群二维码" height="24"></a>
   <a href="https://space.bilibili.com/3546938634930456"><img src="https://img.shields.io/badge/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9-RoboParty-FB7299?style=flat-square&amp;logo=bilibili&amp;logoColor=white" alt="Bilibili: RoboParty" height="24"></a>
   <a href="assets/xhs.png"><img src="https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E4%BA%8C%E7%BB%B4%E7%A0%81-FF2442?style=flat-square&amp;logo=xiaohongshu&amp;logoColor=white&amp;labelColor=6B7280" alt="小红书二维码" height="24"></a>

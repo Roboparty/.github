@@ -89,7 +89,7 @@ We believe robots will save the world.
 </p>
 
 <p align="center">
-  <a href="assets/qrcode_qq2.jpg"><img src="https://img.shields.io/badge/QQ-1078670917-12B7F5?style=flat-square&amp;logo=qq&amp;logoColor=white" alt="QQ community: 1078670917" height="24"></a>
+  <a href="assets/qq-group-qrcode.jpg"><img src="https://img.shields.io/badge/QQ-677469689-12B7F5?style=flat-square&amp;logo=qq&amp;logoColor=white" alt="QQ community: 677469689" height="24"></a>
   <a href="assets/wechat.png"><img src="https://img.shields.io/badge/WeChat-QR_Code-07C160?style=flat-square&amp;logo=wechat&amp;logoColor=white" alt="WeChat: QR Code" height="24"></a>
 </p>
 
